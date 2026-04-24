@@ -13,7 +13,7 @@ public class QuizApp {
     private static final String BASE_URL =
             "https://devapigw.vidalhealthtpa.com/srm-quiz-task";
 
-    private static final String REG_NO = "2024CS101"; // replace with yours
+    private static final String REG_NO = "2024CS101"; 
     private static final int TOTAL_POLLS = 10;
     private static final int DELAY_MS = 5000;
 
